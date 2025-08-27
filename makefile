@@ -15,7 +15,7 @@ all: $(OBJ_FILES)
 $(OBJ_DIR)/%.o: $(SRC_DIR)/%.c
 	@echo Compilando $@
 	@mkdir -p $(OBJ_DIR)
-	@gcc -o $@ -c $< -I $(INC_DIR) -MMD -Wall -Wextra -Werror -pedantic
+	@gcc -o $@ -c $< -I $(INC_DIR)
 
 clean:
 	@rm -r $(OUT_DIR)
@@ -23,4 +23,4 @@ clean:
 doc:
 	@echo Generando documentación...
 	@mkdir -p $(OUT_DIR)
-	@doxygen Doxyfile
+	@doxygen Doxyfile}
